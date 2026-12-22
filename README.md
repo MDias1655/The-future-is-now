@@ -34,7 +34,7 @@ O build reconstrói os materiais distribuídos em partes, verifica o TypeScript 
 
 ## Publicação no GitHub Pages
 
-O workflow `pages.yml` verifica cada envio para `main`. A publicação é manual: depois de ativar **Settings → Pages → Source: GitHub Actions**, abrir **Actions → Apresentação — verificar e publicar → Run workflow**. O workflow não altera a visibilidade do repositório nem ativa Pages por si.
+O workflow `pages.yml` verifica e publica cada envio para `main`, depois de o GitHub Pages estar configurado com **Source: GitHub Actions**. Também pode ser executado manualmente em **Actions → Apresentação — verificar e publicar → Run workflow**. A publicação só avança após a verificação e construção terminarem com sucesso. O workflow não altera a visibilidade do repositório nem ativa Pages por si.
 
 O vídeo maior fica guardado em três partes em `media-parts/`. O build recompõe o MP4 original e verifica o tamanho e SHA-256 antes de publicar. A segunda edição usa a imagem inicial do próprio vídeo, sem depender de um ficheiro de capa separado.
 
