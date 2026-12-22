@@ -1,0 +1,6 @@
+node_modules/
+dist/
+.DS_Store
+*.local
+public/assets/edition2/apresentacao.mp4
+public/assets/edition2/poster.jpg

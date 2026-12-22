@@ -1,0 +1,25 @@
+{
+  "output": "public/assets/edition2/apresentacao.mp4",
+  "size": 17123617,
+  "sha256": "7606479eae390b934e02e2165a46bb04eb32d7d22b3546e81083b80ed7fd6e86",
+  "parts": [
+    {
+      "path": "media-parts/edition2-apresentacao/part-01.bin",
+      "size": 6291456,
+      "sha256": "b09312ea3998f03a891137a7383c60736c773fc016b04eb303c5ea4deabb2e7e",
+      "git_sha": "7271df6b927f69effc713b92d4a8225ca11ed092"
+    },
+    {
+      "path": "media-parts/edition2-apresentacao/part-02.bin",
+      "size": 6291456,
+      "sha256": "ca639b6bcdcbb0de53a975ecee4f56e6542e13e1a2a08f3756aa0e51feffc667",
+      "git_sha": "939b2049951962e6d408f3fde8b74af67e61710d"
+    },
+    {
+      "path": "media-parts/edition2-apresentacao/part-03.bin",
+      "size": 4540705,
+      "sha256": "497c020b3103df5f91e4c7654d7ad9eb58e2d67bce349442ab001043b77f1734",
+      "git_sha": "219672b54d3dff536c4fd82eddb73fb634485cc5"
+    }
+  ]
+}

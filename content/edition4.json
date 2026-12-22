@@ -1,0 +1,134 @@
+{
+  "title": "4.ª edição",
+  "period": "Outubro — dezembro de 2026",
+  "author": "Marco Dias",
+  "groups": [
+    {
+      "id": "contributos",
+      "title": "O meu contributo",
+      "question": "Três aspetos, projetos e ações do Departamento que foram positivamente potenciados graças ao meu contributo individual entre outubro e dezembro.",
+      "items": [
+        {
+          "id": "jellycole",
+          "title": "1. Inovação e apresentação de sugestões de melhoria na Jellycole",
+          "paragraphs": [
+            "Apresentei sugestões de melhoria na Jellycode que vai ser Jellycole, tendo por base as necessidades e dificuldades identificadas no dia a dia das lojas.",
+            "Inovar, simplificar processos e reduzir o tempo dedicado a tarefas administrativas e repetitivas,"
+          ],
+          "quote": "Inovar também é encontrar formas mais simples e eficientes de realizar o nosso trabalho diário."
+        },
+        {
+          "id": "dar-voz",
+          "title": "Dar voz a quem está no terreno",
+          "paragraphs": [
+            "Procurei transmitir ao Cláudio e à equipa de coordenação as dificuldades sentidas pelos colegas no terreno relativamente a procedimentos e tarefas, dando a conhecer a sua realidade, as suas preocupações e o impacto destes processos no seu dia a dia.",
+            "Junto dos colegas, procurei apresentar soluções práticas, encontrar formas de simplificar o processo e prestar apoio na preparação e organização dos Brindes e Promoções."
+          ]
+        },
+        {
+          "id": "dar-a-cara",
+          "title": "3. Dar a cara pela empresa junto da Rede de Vendas",
+          "paragraphs": [
+            "Por vezes, sinto que, apesar de trabalharmos todos na mesma empresa, parece que trabalhamos em empresas diferentes.",
+            "Enquanto Departamento de Apoio à Excelência, estamos na linha da frente com a Rede de Vendas. Sempre que surgem constrangimentos no SaSo, no DAF ou na entrega de máquinas, somos nós que temos de dar a cara, transmitir as mensagens, tranquilizar as pessoas e minimizar o impacto dessas situações.",
+            "Muitas vezes, perante a falta de resposta ou respondem com perguntas! Sem soluções. de outros departamentos, temos de procurar informação, insistir e acompanhar os assuntos até à sua resolução. Somos nós que sentimos, em primeira mão, as dificuldades e as frustrações dos Agentes, Líderes de Equipa e Gestoras.",
+            "Ao longo deste trimestre, procurei assumir essa responsabilidade, encontrar soluções e dar respostas, mesmo quando isso implicou reorganizar a minha agenda, alterar prioridades e adiar tarefas diárias."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aprendizagens",
+      "title": "O que aprendi",
+      "question": "Três principais aprendizagens sobre mim enquanto profissional entre outubro e dezembro.",
+      "items": [
+        {
+          "id": "prioridades",
+          "title": "1. Aprender a gerir prioridades e reconhecer os meus limites",
+          "paragraphs": [
+            "Ao longo deste trimestre, percebi o quanto é difícil e desafiante acompanhar vários assuntos em simultâneo.",
+            "Muitas vezes, passo o dia a «apagar fogos» e, quando chego ao final do dia, aquilo que deveria ter acompanhado, de acordo com as minhas funções, fica pendente ou não é realizado com o brio e a dedicação que gostaria.",
+            "Na construção de uma casa, cada profissional tem a sua especialidade. Se o eletricista não concluir corretamente o seu trabalho, fará sentido pedir ao serralheiro que resolva o problema?",
+            "Devemos definir prioridades, respeitar as responsabilidades de cada área e reconhecer os meus próprios limites.",
+            "A minha disponibilidade para ajudar os outros também precisa de deixar espaço para cumprir bem as minhas responsabilidades."
+          ]
+        },
+        {
+          "id": "equilibrio",
+          "title": "2. Compreender as pessoas e respeitar o seu equilíbrio",
+          "paragraphs": [
+            "Quanto mais conheço e converso com as pessoas, mais acredito que devemos acrescentar o trabalho ao velho ditado de que futebol, política e religião não se discutem.",
+            "Cada pessoa tem a sua perspetiva, a sua realidade e as suas prioridades.",
+            "Tenho aprendido que a vida pessoal de cada um não fica em pausa quando começa o dia de trabalho.",
+            "A cultura de responder sempre, de estar permanentemente disponível e de considerar tudo urgente cria uma sensação constante de pressão e acaba por consumir a nossa energia, muitas vezes antes de o dia terminar.",
+            "Valorizo cada vez mais a importância de horários equilibrados, das pausas e do respeito pelo tempo de cada pessoa, incluindo o meu.",
+            "Quanto melhor estivermos enquanto pessoas, melhores condições teremos para dar o nosso melhor enquanto profissionais."
+          ]
+        },
+        {
+          "id": "cuidar",
+          "title": "3. Evoluir enquanto líder é cuidar das pessoas",
+          "paragraphs": [
+            "Tenho refletido cada vez mais sobre a rapidez com que o tempo passa. O trabalho continua à nossa espera, os e-mails continuam a chegar, os problemas continuam a surgir, mas a vida segue e o tempo não volta atrás.",
+            "Aprendi que um ambiente de trabalho onde predominam a crítica e o julgamento acaba por desgastar as pessoas, retirar-lhes o foco, diminui a motivação e compromete o seu desempenho.",
+            "Quero continuar a evoluir, aprender a ouvir mais, compreender melhor, reconhecer o esforço de cada um e saber corrigir sem desmotivar.",
+            "Se queremos pessoas empenhadas, motivadas e comprometidas com os resultados, temos também de criar condições para que se sintam respeitadas, apoiadas e valorizadas."
+          ],
+          "quote": "Cuidar das pessoas é cuidar do negócio. Quanto melhor cuidarmos das nossas pessoas, melhores condições teremos para alcançar os resultados que procuramos."
+        }
+      ]
+    },
+    {
+      "id": "agradecimentos",
+      "title": "Agradecimentos",
+      "question": "Três mensagens de agradecimento especial de 2026 a três membros da Equipa The Future Is Now.",
+      "items": [
+        {
+          "id": "paulo",
+          "title": "1. Paulo Mesquita",
+          "subtitle": "Ajuda a crescer enquanto líder",
+          "paragraphs": [
+            "Quero agradecer ao Paulo, uma pessoa que, ao longo deste ano, me ajudou a compreender melhor as responsabilidades de liderar uma equipa.",
+            "Nem sempre é fácil tomar decisões, gerir expectativas e encontrar o equilíbrio entre as pessoas e os resultados.",
+            "Uma das coisas que mais valorizo no Paulo é o facto de apresentar, muitas vezes, um ponto de vista contrário ao meu. Nem sempre concordamos, mas é importante termos alguém que nos desafie e nos faça olhar para as situações de outra perspetiva."
+          ],
+          "quote": "Quero também valorizar quem teve a visão estratégica de escolher o Paulo para ser meu mentor e buddy. Foi uma decisão muito bem planeada, que demonstrou visão estratégica e sabedoria."
+        },
+        {
+          "id": "alexandre",
+          "title": "2. Alexandre",
+          "subtitle": "A quem mostrou o verdadeiro espírito de equipa",
+          "paragraphs": [
+            "Quero agradecer ao Alexandre, uma pessoa que demonstrou sempre disponibilidade, espírito de entreajuda e vontade de contribuir para o trabalho de todos na Zona Norte.",
+            "É bom ter um amigo em quem podemos confiar, com quem podemos desabafar e ouvir uma opinião diferente, mas sempre sincera, sem esperar nada em troca.",
+            "É daquelas pessoas que ficam genuinamente felizes por ver os outros bem e pelas suas conquistas.",
+            "Num Departamento em que surgem tantas situações inesperadas e em que, por vezes, até parece que vamos fritar a pipoca, ter alguém assim ao nosso lado é um luxo!"
+          ],
+          "quote": "Obrigado, Alexandre, pela amizade, pela confiança, pela sinceridade e por estares sempre presente, nos bons e nos maus momentos."
+        },
+        {
+          "id": "alexandra",
+          "title": "3. Alexandra Guerreiro",
+          "subtitle": "A quem me inspirou pela sua forma de estar",
+          "paragraphs": [
+            "O último agradecimento é para a Alexandra Guerreiro, que me mostrou que a boa disposição e a tranquilidade fazem toda a diferença no nosso dia de trabalho.",
+            "A Alexandra tem uma forma muito própria de estar. Vive um dia de cada vez, sem perder a calma nem a boa disposição, mesmo quando tem imenso trabalho.",
+            "Está sempre disponível para ouvir, explicar, partilhar conhecimentos e dar conselhos. Muitas vezes, acaba por abdicar do seu próprio tempo de descanso para ajudar os outros.",
+            "É uma forma de estar que admiro e com a qual tenho muito a aprender."
+          ]
+        }
+      ]
+    }
+  ],
+  "closingTitle": "UMA ÚLTIMA PALAVRA…",
+  "closing": [
+    "Quero também deixar um agradecimento a todos os que estão aqui.",
+    "Todos, de alguma forma, me ajudaram ao longo deste ano e com todos aprendi alguma coisa.",
+    "Cada um de vocês contribuiu, à sua maneira, para o meu crescimento",
+    "Gostava de falar de cada um, mas não me posso alongar muito nos agradecimentos, senão ultrapasso os 10 minutos da apresentação!",
+    "E termino com uma frase de que gosto muito e que já partilhei convosco na edição anterior.",
+    "A vida é para se viver, sorrir, aprender e criar memórias.",
+    "Obrigado a todos!",
+    "THE FUTURE IS NOW | 2026"
+  ]
+}

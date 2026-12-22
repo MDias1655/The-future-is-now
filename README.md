@@ -1,39 +1,56 @@
 # The Future Is Now — Marco Dias
 
-Site de apresentação das quatro edições de 2026. A abertura dura 75 segundos; a quarta edição contém o texto integral do Marco, dividido em ecrãs. As edições anteriores preservam os slides, o vídeo e o jornal originais. A voz fica limitada aos momentos em que aparecem os avatares de Marco.
+Apresentação das quatro edições de 2026, preparada para publicação estática no GitHub Pages. Inclui os slides, vídeos, PDFs, fotografias da equipa e a quarta edição com as respostas e agradecimentos de Marco Dias.
 
-## Navegação
+## Abrir e apresentar
 
-O separador Momentos reúne seis fotografias dos colegas que o Marco identificou como presentes no The Future Is Now. Os botões de navegação e as miniaturas permitem passar de uma fotografia para outra. O agradecimento final tem uma ligação direta para esta galeria.
+Carregar em **Iniciar apresentação** abre a recordação de 75 segundos. Depois da abertura, a música instrumental acompanha os slides. **Abrir a 4.ª edição** inicia diretamente a apresentação com música.
 
-Os separadores superiores abrem cada edição. Os botões Voltar e Avançar e as setas do teclado mudam de ecrã. Iniciar apresentação conserva a música escolhida e, por defeito, prepara diretamente o áudio local de `public/assets/musica.mp3`. A faixa aparece como «Instrumental da apresentação», tem volume máximo inicial de 40% e repete-se. A abertura mantém o seu som original; a música acompanha os slides depois dela e faz pausa durante os vídeos. A pausa manual mantém-se até carregar novamente em Ouvir. Voltar ao início ou usar Parar música termina a reprodução; recolher as opções deixa o som ligado. O instrumental continua também no separador Momentos. As opções dos Europe e de Mon DJ usam leitores oficiais do YouTube, sempre visíveis, e dependem desse serviço. A faixa local não é apresentada como uma gravação desses artistas. A apresentação adapta-se a PC e telemóvel.
+Os separadores dão acesso às quatro edições e à galeria **Momentos**. Os botões **Voltar** e **Avançar**, ou as setas do teclado, mudam de ecrã. **Ecrã inteiro** está disponível em navegadores compatíveis. O desenho adapta-se a computador e telemóvel.
 
-A passagem dos slides coordena o volume sem reiniciar a faixa: uma breve subida acompanha a transição e o som regressa suavemente ao nível da secção. A música fica mais discreta nos contributos e nas aprendizagens e ganha presença nos agradecimentos, no final e nas fotografias. O volume escolhido pelo utilizador é o limite máximo. A retoma após os vídeos é gradual. No instrumental, uma barra pequena permite pausar e abrir as opções enquanto os slides ocupam o ecrã.
+## Música
 
-O final conserva os agradecimentos, a frase «A vida é para se viver, sorrir, aprender e criar memórias.» e a camisola para o Cláudio. A montagem da equipa com camisolas e as frases que anunciavam surpresas para todos foram retiradas da apresentação.
+O instrumental local repete-se e continua durante a passagem dos slides, sem reiniciar a cada mudança. O volume adapta-se suavemente aos contributos, aprendizagens, agradecimentos e fotografias, respeitando o máximo escolhido pelo utilizador. A música faz pausa durante os vídeos e retoma depois. Uma pausa manual mantém-se até carregar novamente em **Ouvir**; voltar ao início termina a sessão de música.
 
-## Edição
+A abertura e os vídeos conservam o seu som original. As opções adicionais de música usam os leitores oficiais do YouTube e dependem da disponibilidade desse serviço. O instrumental local funciona independentemente do YouTube. Os navegadores podem exigir um toque em **Ouvir** para permitir som.
 
-O botão Editar usa a identidade autenticada pelo alojamento Sites e um código escolhido pelo proprietário na primeira utilização. O código nunca faz parte do código-fonte. Textos e histórico ficam em D1; imagens substituídas ficam em R2. A conta proprietária é configurada pela variável secreta `EDITOR_OWNER_EMAIL`, fora do repositório. O acesso para visitantes é definido separadamente na política de acesso do Site.
+## Desenvolvimento
 
-O editor altera as nove respostas, o encerramento e as fotografias. As alterações são gravadas no servidor e ficam disponíveis nos vários dispositivos. A gravação deteta conflitos entre versões.
+Requisitos: Node.js 22.13 ou superior e npm.
 
-## Estrutura
+```sh
+npm ci
+npm run dev
+```
 
-- `app/page.tsx`: navegação e apresentação.
-- `content/moments.json` e `app/moments.css`: fotografias da equipa e respetiva apresentação.
-- `app/music-player.tsx`, `app/youtube-player.tsx`, `app/music-cues.ts` e `app/music-player.css`: áudio, transições de volume coordenadas com os slides e opções de reprodução pelo YouTube.
-- `app/editor-ui.js` e `app/editor.css`: interface de edição.
-- `content/edition4.json`: texto inicial integral.
-- `content/archive.json`: índice dos slides e posição do primeiro avatar.
-- `public/assets`: materiais das quatro edições e instrumental.
-- `server/editor-api.ts`: autorização, código de edição, sessões, texto e imagens.
-- `db/schema.ts` e `drizzle/0000_editor.sql`: esquema e migração inicial.
+Para preparar a publicação:
 
-Usa o starter Vinext oficial do Sites. A configuração `.openai/hosting.json` preserva o projeto existente e declara os bindings `DB` e `BUCKET`.
+```sh
+npm run build
+npm run preview
+```
 
-## Verificação
+O build reconstrói os materiais distribuídos em partes, verifica o TypeScript e produz a pasta `dist/`. Os caminhos relativos permitem publicar esta pasta tanto na raiz de um domínio como num subdiretório, incluindo o caminho do projeto no GitHub Pages. A navegação usa fragmentos `#`, que não exigem regras de redirecionamento no servidor.
 
-Build de produção e navegação verificadas. Testes do servidor cobrem autorização, origem dos pedidos, código e sessão, limites de tentativas, validação, conflitos de versões, revogação e imagens. O desenho foi observado em larguras de PC e de telemóvel, em retrato e paisagem.
+## Publicação no GitHub Pages
 
-Não adicionar credenciais, códigos escolhidos, dados de sessão ou fotografias de pessoas não identificadas ao repositório. A fotografia de Paulo foi fornecida e identificada pelo Marco e está incluída no agradecimento dele. As restantes fotografias novas foram identificadas pelo Marco como sendo dos colegas presentes no encontro e aparecem na galeria sem atribuição de nomes individuais.
+O workflow `pages.yml` verifica cada envio para `main`. A publicação é manual: depois de ativar **Settings → Pages → Source: GitHub Actions**, abrir **Actions → Apresentação — verificar e publicar → Run workflow**. O workflow não altera a visibilidade do repositório nem ativa Pages por si.
+
+O vídeo maior fica guardado em três partes em `media-parts/`. O build recompõe o MP4 original e verifica o tamanho e SHA-256 antes de publicar. A segunda edição usa a imagem inicial do próprio vídeo, sem depender de um ficheiro de capa separado.
+
+## Atualizar conteúdo
+
+Os textos da quarta edição estão em `content/edition4.json`. As listas de slides e de fotografias estão em `content/archive.json` e `content/moments.json`. Os materiais ficam em `public/assets/`.
+
+Esta versão é estática: as alterações são feitas nos ficheiros do repositório e publicadas num novo build. O editor com armazenamento no servidor da versão anterior não faz parte deste alojamento.
+
+## Estrutura principal
+
+- `app/page.tsx`: apresentação e navegação.
+- `app/main.tsx` e `index.html`: entrada da aplicação.
+- `app/music-player.tsx`, `app/youtube-player.tsx` e `app/music-cues.ts`: reprodução de áudio e transições de volume.
+- `app/globals.css`, `app/moments.css` e `app/music-player.css`: apresentação visual.
+- `content/`: textos e índices.
+- `public/assets/`: fotografias, slides, PDFs, vídeos e instrumental.
+
+Não guardar palavras-passe, tokens ou outros dados de acesso no repositório.
